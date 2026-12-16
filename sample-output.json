@@ -1,0 +1,172 @@
+[
+  {
+    "rowType": "week-summary",
+    "message": "Week 2026-12-07 to 2026-12-13: 31,766 records in the CMS file (11297 new, 19606 updated, 63 reactivated, 800 deactivated) before your filters.",
+    "week": {
+      "from": "2026-12-07",
+      "to": "2026-12-13"
+    },
+    "new": 11297,
+    "updated": 19606,
+    "reactivated": 63,
+    "deactivated": 800,
+    "records": 31766
+  },
+  {
+    "rowType": "provider-change",
+    "changeType": "new",
+    "changedFields": null,
+    "changes": null,
+    "weekOf": {
+      "from": "2026-12-07",
+      "to": "2026-12-13"
+    },
+    "onWatchlist": false,
+    "npi": "1153225275",
+    "entityType": "organization",
+    "name": "ERIN KAUFFMAN DDS, PLLC",
+    "organizationName": "ERIN KAUFFMAN DDS, PLLC",
+    "otherName": null,
+    "primaryTaxonomy": {
+      "code": "1223G0001X",
+      "description": "Dental Providers/Dentist/General Practice",
+      "license": null,
+      "licenseState": null
+    },
+    "taxonomies": [
+      {
+        "code": "1223G0001X",
+        "description": "Dental Providers/Dentist/General Practice",
+        "primary": true,
+        "license": null,
+        "licenseState": null
+      }
+    ],
+    "practiceAddress": {
+      "line1": "22815 US HIGHWAY 281 N STE 102",
+      "line2": null,
+      "city": "SAN ANTONIO",
+      "state": "TX",
+      "zip": "78258-5051",
+      "country": "US",
+      "phone": "2107645814",
+      "fax": "2107645916"
+    },
+    "mailingAddress": {
+      "line1": "22815 US HIGHWAY 281 N STE 102",
+      "line2": null,
+      "city": "SAN ANTONIO",
+      "state": "TX",
+      "zip": "78258-5051",
+      "country": "US",
+      "phone": "2107645814",
+      "fax": "2107645916"
+    },
+    "authorizedOfficial": {
+      "name": "ERIN KAUFFMAN",
+      "title": "OWNER",
+      "phone": "2107645814",
+      "credential": "DDS"
+    },
+    "organizationSubpart": "N",
+    "parentOrganizationName": null,
+    "enumerationDate": "2026-12-10",
+    "lastUpdateDate": "2026-12-10",
+    "certificationDate": "2026-12-10",
+    "reactivationDate": null,
+    "replacementNpi": null,
+    "npiRegistryUrl": "https://npiregistry.cms.hhs.gov/provider-view/1153225275",
+    "source": "CMS NPPES weekly file NPPES_Data_Dissemination_120726_121326_Weekly_V2.zip"
+  },
+  {
+    "rowType": "provider-change",
+    "changeType": "updated",
+    "changedFields": [
+      "credential",
+      "practiceAddress",
+      "practicePhone",
+      "mailingAddress"
+    ],
+    "changes": {
+      "credential": {
+        "label": "Credential",
+        "from": null,
+        "to": "DDS"
+      },
+      "practiceAddress": {
+        "label": "Practice location address",
+        "from": "9611 SUMMER BREEZE DR, PEARLAND, TX 77584-2780",
+        "to": "17330 HIGHWAY 3, WEBSTER, TX 77598-4133"
+      },
+      "practicePhone": {
+        "label": "Practice phone or fax",
+        "from": "phone 8323720787",
+        "to": "phone 2815603020"
+      },
+      "mailingAddress": {
+        "label": "Mailing address",
+        "from": "9611 SUMMER BREEZE DR, PEARLAND, TX 77584-2780",
+        "to": "17330 HIGHWAY 3, WEBSTER, TX 77598-4133"
+      }
+    },
+    "weekOf": {
+      "from": "2026-12-07",
+      "to": "2026-12-13"
+    },
+    "onWatchlist": false,
+    "npi": "1013201771",
+    "entityType": "individual",
+    "name": "AN DUC PHAM, DDS",
+    "firstName": "AN",
+    "middleName": "DUC",
+    "lastName": "PHAM",
+    "namePrefix": null,
+    "nameSuffix": null,
+    "credential": "DDS",
+    "sexCode": "M",
+    "otherName": null,
+    "primaryTaxonomy": {
+      "code": "1223G0001X",
+      "description": "Dental Providers/Dentist/General Practice",
+      "license": "26547",
+      "licenseState": "TX"
+    },
+    "taxonomies": [
+      {
+        "code": "1223G0001X",
+        "description": "Dental Providers/Dentist/General Practice",
+        "primary": true,
+        "license": "26547",
+        "licenseState": "TX"
+      }
+    ],
+    "practiceAddress": {
+      "line1": "17330 HIGHWAY 3",
+      "line2": null,
+      "city": "WEBSTER",
+      "state": "TX",
+      "zip": "77598-4133",
+      "country": "US",
+      "phone": "2815603020",
+      "fax": null
+    },
+    "mailingAddress": {
+      "line1": "17330 HIGHWAY 3",
+      "line2": null,
+      "city": "WEBSTER",
+      "state": "TX",
+      "zip": "77598-4133",
+      "country": "US",
+      "phone": "2815603020",
+      "fax": null
+    },
+    "soleProprietor": "Y",
+    "enumerationDate": "2011-05-30",
+    "lastUpdateDate": "2026-12-08",
+    "certificationDate": "2026-12-08",
+    "reactivationDate": null,
+    "replacementNpi": null,
+    "npiRegistryUrl": "https://npiregistry.cms.hhs.gov/provider-view/1013201771",
+    "source": "CMS NPPES weekly file NPPES_Data_Dissemination_120726_121326_Weekly_V2.zip"
+  }
+]
